@@ -141,6 +141,7 @@ Public release executables use Azure code signing. R-Team OC checks the SHA-256 
 ## Related tools
 
 - [SB SSD Temps](https://github.com/ShrimpBrime/SB-SSD-Temps-Releases) — Free Windows utility for monitoring SSD and NVMe temperatures, thermal history, and live read/write activity.
+- [SB Stability Tracker](https://github.com/ShrimpBrime/Stability-Tracker) — Windows stability diagnostics, hardware telemetry, and frame-time analysis.
 
 ## License
 
