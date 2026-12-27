@@ -138,6 +138,10 @@ Public release executables use Azure code signing. R-Team OC checks the SHA-256 
 | `RTeamOC.build.218.zip` | `8198514AFB4D4E67EA2D75CFC269664775EE76FBC06B33A153F0E8EDAFB7DEA9` |
 | `RTeamOC.exe` | `469FA0E1767D95F9DE2805BC00BB801B904EA89D00BB42226A27F3FF4F1ACC79` |
 
+## Related tools
+
+- [SB SSD Temps](https://github.com/ShrimpBrime/SB-SSD-Temps-Releases) — Free Windows utility for monitoring SSD and NVMe temperatures, thermal history, and live read/write activity.
+
 ## License
 
 R-Team OC is proprietary software. See the included **EULA** and **Third-Party Notices** for usage terms and the applicable AMD SDK and platform notices.
