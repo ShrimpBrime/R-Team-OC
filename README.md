@@ -148,3 +148,7 @@ Public release executables use Azure code signing. R-Team OC checks the SHA-256 
 R-Team OC is proprietary software. See the included **EULA** and **Third-Party Notices** for usage terms and the applicable AMD SDK and platform notices.
 
 AMD and Radeon are trademarks of Advanced Micro Devices, Inc. R-Team OC is independently developed and is not affiliated with or endorsed by AMD.
+
+## Support development
+
+If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
